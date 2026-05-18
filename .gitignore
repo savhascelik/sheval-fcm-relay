@@ -1,0 +1,31 @@
+# Sheval FCM Relay — .gitignore
+# Whitelist: only the source needed to build and deploy the Cloud Function.
+
+# 1) Block everything by default.
+/*
+
+# 2) Re-allow what is actually part of the relay.
+!.gitignore
+!.env.template
+!README.md
+!package.json
+!package-lock.json
+!tsconfig.json
+!/src
+
+# 3) Inside whitelisted folders, exclude generated and IDE files.
+**/node_modules/
+**/lib/
+**/dist/
+**/.firebase/
+**/firebase-debug.log
+**/.idea/
+**/*.iml
+**/.DS_Store
+
+# 4) Secrets — must never be committed.
+.env
+.env.local
+.env.*.local
+service-account*.json
+firebase-adminsdk-*.json
