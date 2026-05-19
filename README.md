@@ -1,6 +1,6 @@
 # Sheval — FCM Relay
 
-Stateless Firebase Cloud Function used by [Sheval](https://github.com)
+Stateless Firebase Cloud Function used by [Sheval](https://github.com/savhascelik/sheval)
 (Gemma 4 Good Hackathon submission) to deliver end-to-end encrypted
 messages between the child device and the parent device.
 
